@@ -1,0 +1,16 @@
+Date: Fri, 01 Jan 2027 08:49:52 +0000
+Label: jez
+Origin: jez
+Suite: stable
+MD5Sum:
+ e5dd0d96ac10d8fad3763a9de8cb9fcd             1870 Packages
+ 8e05b6f5284fdda38ccbcc1dd2b21a6f              838 Packages.gz
+SHA1:
+ a3f723869d8c7adc453830f79a9ce6e82db1412d             1870 Packages
+ b643ee9d4d2778f50b7d22d9c8c47ab8215e62b1              838 Packages.gz
+SHA256:
+ 5814e554441729c69ce067360ba33194dfbcd1b0a1ff5580151418080aeb6e11             1870 Packages
+ ec9a7cafcffa57630ab0ab684840cf98a672298b2c4e5eb88b07372e6d29652a              838 Packages.gz
+SHA512:
+ 11411ee44b8a0ccb1d0978bb86cd347a2bd8110612c1010ed4b37c406df6c82ac3c6b62b18af00246f3659753f488ce47ca472a9922c8bb1fc92fab3846d7523             1870 Packages
+ 2ccd7593cef1ec4538273123440a5a4c68ba9b5354fd2a70bec2fbe109d8eb06c0583f1f828db31565ee272b32796c48205a3e85f669234ca6dd6365aea6352c              838 Packages.gz

@@ -1,0 +1,7 @@
+[jez]
+name=jez
+baseurl=https://jez-lang.github.io/packages/rpm
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://jez-lang.github.io/packages/jez.asc

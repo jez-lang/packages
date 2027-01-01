@@ -1,0 +1,42 @@
+Package: jez
+Architecture: all
+Version: 0.8.0
+Priority: optional
+Section: devel
+Maintainer: jez <jez@users.noreply.github.com>
+Installed-Size: 16368
+Depends: default-jre-headless (>= 2:1.17) | openjdk-21-jre-headless | java17-runtime-headless, clang (>= 1:15) | clang-19 | clang-15
+Recommends: git, openssl
+Filename: ./jez_0.8.0_all.deb
+Size: 15656186
+MD5sum: 8be0c5f76c93084ccc40aeb024e215b9
+SHA1: 0e735d47551460a76db1e2934e84ce3491156a0a
+SHA256: fbf4ce17d59c6c8ba919ca239b450b1b7ea5fef87bfb73e684a360fa3cbfacb8
+SHA512: 94d4f93ce7196c7834930f8e9a7b5dbdf7e34ce99cdbca4419af2fffd06ab13f5ca047903dc6a87c0af439db1d6337a9566a48d953fa744811243905fdc759f8
+Homepage: https://jez-lang.github.io/jez/
+Description: Compiler and tools of the jez programming language
+ jez has a syntax close to Scala's, and makes native programs that need no
+ garbage collector. This package has the compiler, the formatter and the
+ language server for editors.
+
+Package: jez
+Architecture: all
+Version: 0.9.0
+Priority: optional
+Section: devel
+Maintainer: jez <jez@users.noreply.github.com>
+Installed-Size: 16860
+Depends: default-jre-headless (>= 2:1.17) | openjdk-21-jre-headless | java17-runtime-headless, clang (>= 1:15) | clang-19 | clang-15
+Recommends: git, openssl
+Filename: ./jez_0.9.0_all.deb
+Size: 16145022
+MD5sum: 18c06347a2afad4d4b936db4ae11e037
+SHA1: fc264ad53af7cdb3126a053006faa5e3f5a9663c
+SHA256: 5878438d696a33d3efbf54c1212548a2334ea800f47d87177b0de782947d073b
+SHA512: e4030b45b6fdc81eaa0cb885923a13b82300d7c4231c38739e9a71782d829c857bb7988f7d8ef4071afeebb195cf1c46620b8019698c2f7a51cee2d1a5dc8a0d
+Homepage: https://jez-lang.github.io/jez/
+Description: Compiler and tools of the jez programming language
+ jez has a syntax close to Scala's, and makes native programs that need no
+ garbage collector. This package has the compiler, the formatter and the
+ language server for editors.
+
